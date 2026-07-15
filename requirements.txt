@@ -1,0 +1,9 @@
+streamlit
+cellpose==3.1.1.2
+torch
+numpy<2.1
+matplotlib
+scikit-image
+pandas
+Pillow
+huggingface_hub
